@@ -156,3 +156,15 @@ x509.genkey
 
 # Documentation toolchain
 sphinx_*/
+# Build outputs
+build*.log
+build*.sh
+check_config.sh
+*.rej
+*.orig
+
+# KernelSU submodule will be added separately
+
+# KernelSU (external repo, fetched by setup.sh at build time)
+KernelSU/
+drivers/kernelsu
